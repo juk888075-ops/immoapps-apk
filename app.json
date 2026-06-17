@@ -1,0 +1,75 @@
+{
+  "expo": {
+    "name": "ImmoApps",
+    "slug": "immoapps",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "immoapps",
+    "userInterfaceStyle": "automatic",
+   "newArchEnabled": false,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.juknpx.immoapps",
+      "infoPlist": {
+        "NSSpeechRecognitionUsageDescription": "Allow $(PRODUCT_NAME) to use speech recognition.",
+        "NSMicrophoneUsageDescription": "Allow $(PRODUCT_NAME) to use the microphone."
+      }
+    },
+    "android": {
+      "package": "com.juk.immoapps",
+      "adaptiveIcon": {
+        "backgroundColor": "#0a5d68",
+        "foregroundImage": "./assets/icon.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+        "android.permission.ACCESS_MEDIA_LOCATION",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_MEDIA_AUDIO",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "imageWidth": 180,
+          "resizeMode": "contain",
+          "backgroundColor": "#0a5d68"
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Autoriser l'accès à vos photos pour enregistrer les annonces.",
+          "savePhotosPermission": "Autoriser l'enregistrement des images dans votre galerie.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ],
+      "expo-speech-recognition",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "3f10930a-9ff8-4fad-8d28-60fbfe5ecfe0"
+      }
+    }
+  }
+}

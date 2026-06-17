@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "622623059942",
+    "project_id": "immoapps-e4834",
+    "storage_bucket": "immoapps-e4834.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:622623059942:android:19994cdd62fb3a5ce6b027",
+        "android_client_info": {
+          "package_name": "com.juk.immoapps"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxoD1NqDlc3IgTRKooGgB7utuL8dGFNVE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
